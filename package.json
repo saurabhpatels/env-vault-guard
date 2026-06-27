@@ -1,0 +1,42 @@
+{
+  "name": "env-vault-guard",
+  "version": "1.0.0",
+  "description": "Compile-time and runtime environment variable auditor and leak prevention shield.",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/cjs/index.js",
+      "import": "./dist/esm/index.js",
+      "types": "./dist/esm/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "npm run build:cjs && npm run build:esm",
+    "build:cjs": "tsc -p tsconfig.cjs.json",
+    "build:esm": "tsc -p tsconfig.esm.json",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "dotenv",
+    "security",
+    "secret-leak",
+    "process.env",
+    "env",
+    "vite-plugin",
+    "webpack-plugin",
+    "auditor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "webpack": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}
